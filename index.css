@@ -100,7 +100,7 @@ h1, h2, h3 {
     gap: 32px;
     align-items: flex-start;
 }
-.cartaz-lateralp {
+.cartaz-lateral p {
     font-size: 22px;
     font-weight: 600;
     line-height: 1.3;
